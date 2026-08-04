@@ -19,7 +19,6 @@
 ### 💼 Experience
 
 **AI Engineer** @ [Innoflexion Technologies](https://innoflexion.com/) · *Jun 2025 – Present*
-*(Started as an intern during final year of B.Tech, converted to full-time AI Engineer after graduating)*
 
 - Designed and built a **conversational analytics AI agent** (natural language → SQL) that queries live relational databases (PostgreSQL, MSSQL, Oracle) and flat-file/Parquet datasets through a single unified agent interface, built on the **Agno** agent framework.
 - Implemented **long-term agent memory** as a temporal knowledge graph (**Neo4j + Graphiti**), including migrating the embedding layer to **AWS Bedrock (Titan)** embeddings.
@@ -46,14 +45,8 @@ Every org, project, and developer gets a role-scoped AI chatbot backed by a livi
 - 📦 **One-command onboarding** — `npx @nexusmcp/cli init` scaffolds `.mcp.json` with credential shielding
 - ☁️ Deploying to **Azure**; currently running on **Neo4j AuraDB** + containerized PostgreSQL
 
-```bash
-# Start all services: FastAPI API, PostgreSQL 16 + pgvector, Neo4j 5.24
-docker compose up --build -d
-curl http://localhost:8000/health
-```
 
 **Stack:** `FastAPI` · `PostgreSQL + pgvector` · `Neo4j` · `FastMCP` · `Redis` · `OPA/Rego` · `React` · `Docker` · `Azure`
-**Repo:** [<NEXUS_MCP_REPO_URL>](<NEXUS_MCP_REPO_URL>)
 
 ---
 
