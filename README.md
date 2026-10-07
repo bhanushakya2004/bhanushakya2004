@@ -8,7 +8,7 @@
 </p>
 
 - 💼 **AI Engineer** @ [Innoflexion Technologies](https://innoflexion.com/) — building production agentic AI & data platforms
-- 🔭 Currently building **[Nexus MCP](<NEXUS_MCP_REPO_URL>)** — a temporal-knowledge-graph PM platform for AI coding agents
+- 🔭 Currently building **[RivalScope](https://bhanushakya.substack.com/p/i-built-an-ai-system-that-watches)** — A multi-agent AI system that monitors competitors, verifies market signals, and turns real-time intelligence into actionable strategic insights.
 - 🌱 Deepening: **agentic system design, knowledge graphs, and backend infra at scale**
 - 🏆 Smart India Hackathon (SIH) National Finalist — Top 6 nationwide, Grand Finale at IIT Hyderabad
 - 👯 Open to collaborating on interesting agentic/RAG/dev-tooling projects
