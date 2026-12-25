@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bhanu Shakya — AI Engineer</title>
+    <meta
+      name="description"
+      content="Bhanu Shakya — AI Engineer building agent harnesses, MCP servers, generative React UI protocols, RAG pipelines, and Cloudflare Dynamic Worker sandboxes."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Bhanu Shakya</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#experience">Experience</a>
+          <a href="#project">Project</a>
+          <a href="#stack">Stack</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero container">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          AI Engineer @ Innoflexion Technologies · 1.5+ yrs production AI engineering
+        </div>
+
+        <h1>Building agent harnesses, MCP tooling, and isolated code-execution runtimes.</h1>
+
+        <p class="hero-lead">
+          I'm <strong>Bhanu Shakya</strong>, an AI &amp; Backend Engineer specializing in stateful
+          agent orchestration, <strong>FastMCP</strong> servers, generative
+          <strong>Agent-to-UI</strong> rendering in React, temporal knowledge graphs
+          (<strong>Neo4j + Graphiti</strong>), and zero-trust <strong>V8 isolate</strong> sandboxes.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="https://github.com/bhanushakya2004/CodeOnTheFly" target="_blank" rel="noreferrer">
+            Explore CodeOnTheFly
+          </a>
+          <a class="btn secondary" href="https://github.com/bhanushakya2004" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <a class="btn secondary" href="https://linkedin.com/in/bhanu-shakya-081a8a212" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a class="btn secondary" href="https://x.com/bhanushakya2004" target="_blank" rel="noreferrer">
+            X / Twitter
+          </a>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-box">
+            <div class="metric-val">17 mos</div>
+            <div class="metric-label">7 mo Full-Time + 10 mo Intern @ Innoflexion</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">Top 6</div>
+            <div class="metric-label">SIH National Finalist · IIT Hyderabad</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">V8 + MCP</div>
+            <div class="metric-label">Cloudflare Dynamic Workers &amp; FastMCP</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section container">
+        <div class="section-head">
+          <div class="eyebrow">WORK EXPERIENCE</div>
+          <h2>Production Agentic Systems</h2>
+        </div>
+
+        <article class="exp-card">
+          <div class="exp-top">
+            <div>
+              <h3>AI Engineer — Innoflexion Technologies</h3>
+              <p class="exp-sub">
+                Full-Time AI Engineer (7 months) · Promoted from AI Engineer Intern (10 months)
+              </p>
+            </div>
+            <a href="https://innoflexion.com/" target="_blank" rel="noreferrer" class="ext-chip">
+              innoflexion.com ↗
+            </a>
+          </div>
+
+          <div class="exp-grid">
+            <div class="exp-item">
+              <h4>Agent Harness &amp; Orchestration</h4>
+              <p>
+                Built internal multi-turn agent harnesses managing tool routing, memory injection,
+                execution guardrails, and structured response synthesis across enterprise workflows.
+              </p>
+            </div>
+            <div class="exp-item">
+              <h4>Agent-to-UI Protocol (React)</h4>
+              <p>
+                Designed and implemented an agent-to-UI protocol where backend agents stream
+                structured UI specs rendered live into interactive React components.
+              </p>
+            </div>
+            <div class="exp-item">
+              <h4>FastMCP Servers &amp; NL-to-SQL Agent</h4>
+              <p>
+                Built production FastMCP servers and an NL-to-SQL analytics agent across PostgreSQL,
+                MSSQL, Oracle, and Parquet (Agno) backed by a semantic query cache.
+              </p>
+            </div>
+            <div class="exp-item">
+              <h4>Long-Term Memory &amp; Hybrid RAG</h4>
+              <p>
+                Engineered temporal knowledge-graph memory using Neo4j + Graphiti (AWS Bedrock Titan
+                embeddings) alongside Mistral OCR, Airflow ETL, and pgvector hybrid search.
+              </p>
+            </div>
+          </div>
+
+          <div class="tag-row">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>Agno</span>
+            <span>FastMCP</span>
+            <span>React</span>
+            <span>PostgreSQL + pgvector</span>
+            <span>Neo4j + Graphiti</span>
+            <span>Redis</span>
+            <span>Apache Airflow</span>
+            <span>AWS Bedrock &amp; Fargate</span>
+            <span>Docker</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- FEATURED PROJECT -->
+      <section id="project" class="section container">
+        <div class="section-head">
+          <div class="eyebrow">OPEN-SOURCE ARCHITECTURE SHOWCASE</div>
+          <h2>CodeOnTheFly — Code-Mode Agent Harness</h2>
+          <p class="section-desc">
+            Instead of bouncing bulky raw tables through model context or using unsafe
+            <code>eval()</code>, the agent inspects typed MCP schemas, writes JavaScript at runtime,
+            validates the AST, and executes it inside an isolated Cloudflare Dynamic Worker
+            (<code>workerd</code> V8 isolate).
+          </p>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-title-row">
+              <svg class="worker-logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path
+                  d="M32 7L54 19.5V44.5L32 57L10 44.5V19.5L32 7Z"
+                  fill="#090d16"
+                  stroke="#f38020"
+                  stroke-width="3.2"
+                  stroke-linejoin="round"
+                />
+                <path d="M23.5 25.5L17.5 32L23.5 38.5" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M40.5 25.5L46.5 32L40.5 38.5" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M34.5 19.5L27 33H33L29.5 44.5L38.5 30.5H32.5L34.5 19.5Z" fill="#f38020" />
+              </svg>
+              <div>
+                <h3>TypeScript · LangGraph.js · Amazon Bedrock · Cloudflare workerd</h3>
+                <p class="muted">Live Dockerized Runtime · MIT Licensed · 47/47 Tests Passing</p>
+              </div>
+            </div>
+            <a
+              class="btn secondary"
+              href="https://github.com/bhanushakya2004/CodeOnTheFly"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View Repository ↗
+            </a>
+          </div>
+
+          <div class="arch-flow" id="arch-flow" aria-label="CodeOnTheFly Execution Flow">
+            <button type="button" class="arch-step active" data-detail="LangGraph.js runs a 9-node StateGraph (intake -> discover -> agent -> validate_code -> execute_tools -> classify -> respond -> finalize) with SQLite checkpoints and SHA-256 hash-chained audit logs.">
+              <span class="arch-num">01</span>
+              <strong>LangGraph Host</strong>
+              <small>9-node StateGraph</small>
+            </button>
+            <span class="arch-sep" aria-hidden="true">→</span>
+            <button type="button" class="arch-step" data-detail="Amazon Bedrock (us.anthropic.claude-sonnet-5 via @langchain/aws ChatBedrockConverse) receives generated TypeScript codemode.* declarations and writes async JS at runtime.">
+              <span class="arch-num">02</span>
+              <strong>Amazon Bedrock</strong>
+              <small>Reasons &amp; writes JS</small>
+            </button>
+            <span class="arch-sep" aria-hidden="true">→</span>
+            <button type="button" class="arch-step" data-detail="Raw artifacts are persisted BEFORE validation (immutable SHA-256), parsed with acorn AST, checked for forbidden network/eval/process tokens, and allow-list verified.">
+              <span class="arch-num">03</span>
+              <strong>acorn AST Guard</strong>
+              <small>Static code check</small>
+            </button>
+            <span class="arch-sep" aria-hidden="true">→</span>
+            <button type="button" class="arch-step" data-detail="Cloudflare Dynamic Workers (@cloudflare/codemode + workerd LOADER) execute JS inside ephemeral V8 isolates with globalOutbound: null, zero secrets, 30s timeout, and a 20 RPC call cap.">
+              <span class="arch-num">04</span>
+              <strong>workerd V8 Isolate</strong>
+              <small>globalOutbound: null</small>
+            </button>
+            <span class="arch-sep" aria-hidden="true">→</span>
+            <button type="button" class="arch-step" data-detail="Fail-closed MCP Streamable HTTP Capability Gateway verifies Origin, 256KB streaming cap, constant-time Bearer auth, and short-lived 60s HMAC x-grant tokens before executing deterministic pricing/tax/FX rules.">
+              <span class="arch-num">05</span>
+              <strong>Capability Gateway</strong>
+              <small>MCP + HMAC x-grant</small>
+            </button>
+          </div>
+
+          <div class="arch-detail" id="arch-detail">
+            LangGraph.js runs a 9-node StateGraph (intake -&gt; discover -&gt; agent -&gt;
+            validate_code -&gt; execute_tools -&gt; classify -&gt; respond -&gt; finalize) with
+            SQLite checkpoints and SHA-256 hash-chained audit logs.
+          </div>
+
+          <div class="highlights-grid">
+            <div class="highlight">
+              <strong>Security-First Isolation</strong>
+              <span>Verified <code>S-01..S-07</code> against real <code>workerd</code>: blocks <code>fetch()</code> egress, exposes zero host env keys, and caps subcalls at 20.</span>
+            </div>
+            <div class="highlight">
+              <strong>Chatbot + Behind-the-Scenes UI</strong>
+              <span>React + Nginx SSE workbench lets users chat cleanly or toggle the interactive pipeline graph, highlighted JS, and V8 stdout.</span>
+            </div>
+            <div class="highlight">
+              <strong>Deterministic Code Mode Demo</strong>
+              <span>SaaS pricing, promo caps, India GST/VAT, FX conversion, and 240 paginated accounts execute in exact V8 JS arithmetic.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STACK -->
+      <section id="stack" class="section container">
+        <div class="section-head">
+          <div class="eyebrow">TECHNICAL STACK</div>
+          <h2>Tools I Build With</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>Agent &amp; LLM Engineering</h3>
+            <p>LangGraph.js, Agno, FastMCP, MCP Streamable HTTP, Agent-to-UI Protocol, Amazon Bedrock, Hybrid RAG, Semantic Query Caching</p>
+          </div>
+          <div class="stack-card">
+            <h3>Sandboxing &amp; Backend</h3>
+            <p>Python, FastAPI, TypeScript, Node.js, Cloudflare Dynamic Workers (workerd), React, Vite, REST &amp; SSE APIs</p>
+          </div>
+          <div class="stack-card">
+            <h3>Data, Memory &amp; Infra</h3>
+            <p>PostgreSQL (pgvector), Neo4j, Graphiti, Redis, Apache Airflow, Parquet, SQLite, Docker, AWS (Bedrock, Fargate)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- RECOGNITION & CONTACT -->
+      <section id="contact" class="section container contact-section">
+        <div class="contact-card">
+          <div>
+            <div class="eyebrow">RECOGNITION &amp; CONTACT</div>
+            <h2>Let's talk agent harnesses, MCP, and AI backend architecture</h2>
+            <p class="muted">
+              Smart India Hackathon National Finalist (Top 6 nationwide · IIT Hyderabad). Open to
+              challenging AI Engineering roles and technical collaborations.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn primary" href="mailto:work.bhanu2004@gmail.com">work.bhanu2004@gmail.com</a>
+            <button type="button" class="btn secondary" id="copy-email-btn">Copy Email</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <span>Bhanu Shakya</span>
+      <span class="footer-links">
+        <a href="https://github.com/bhanushakya2004" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/bhanu-shakya-081a8a212" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://x.com/bhanushakya2004" target="_blank" rel="noreferrer">X</a>
+      </span>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
